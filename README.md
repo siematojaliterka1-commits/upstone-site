@@ -1,3 +1,3 @@
-# Upstone
+upstone.pro: the home page (English `index.html`, Polish `pl.html`), privacy policy, support and coach links.
 
-Public pages for the Upstone app: privacy policy and support.
+`home.css`, `home.js` and `a/` belong to the home page only. `style.css` belongs to the other pages.
