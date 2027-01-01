@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://upstone.pro/sitemap.xml
