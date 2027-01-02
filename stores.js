@@ -3,7 +3,7 @@
 var PT='',       // Apple: the number after pt= in your first campaign link
     PAGE_A='',   // Apple: the code after ppid= in the link of the page "One stone"
     PAGE_B='',   // Apple: the code after ppid= in the link of the page "Two stones"
-    LISTING='',  // Google: quitters-day, once that store listing is live
+    LISTING='quitters-day',  // Google: the page "Back to zero", live since 2 January 2027
     COUNT='';    // Extra: the address of films.php, once it stands on your hosting. Empty = nothing is counted here
 /* Nothing below needs a change. No cookies, nothing is stored on the phone. */
 (function(){
